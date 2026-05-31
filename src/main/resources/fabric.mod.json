@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "cobblemon-quick-item-switcher",
+	"version": "${version}",
+	"name": "Cobblemon Quick Item Switch",
+	"description": "Add quick held item switching to Cobblemon's PC",
+	"authors": [
+		"Yukami"
+	],
+	"contact": {
+	},
+	"license": "GPL-3.0-only",
+	"icon": "assets/cobblemon-quick-item-switcher/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yukami.cobblemonitemswitcher.CobblemonQuickItemSwitcher"
+		],
+		"client": [
+			"com.yukami.cobblemonitemswitcher.client.CobblemonQuickItemSwitcherClient"
+		]
+	},
+	"mixins": [
+		"cobblemon-quick-item-switcher.mixins.json",
+		{
+			"config": "cobblemon-quick-item-switcher.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*",
+		"cobblemon": ">=1.7.3"
+	}
+}
